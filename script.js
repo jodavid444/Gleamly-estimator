@@ -459,7 +459,7 @@ function selectField(path, label, options, opts){
 // -------------------------------
 
 function logoIcon(){
-    return `<img src="assets/gleamly-logo.png" alt="Gleamly" class="logo-icon">`;
+    return `<a href="https://gleamly.uk" aria-label="Return to Gleamly website"><img src="assets/gleamly-logo.png" alt="Gleamly" class="logo-icon"></a>`;
 }
 
 // -------------------------------

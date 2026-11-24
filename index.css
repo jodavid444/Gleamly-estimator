@@ -43,6 +43,23 @@ a{
     box-shadow:0 15px 45px rgba(0,0,0,.08);
 }
 
+.back-to-site{
+    display:inline-block;
+    margin-bottom:14px;
+    font-size:13.5px;
+    font-weight:600;
+    color:#1864AB;
+    text-decoration:none;
+}
+
+.back-to-site:hover{
+    text-decoration:underline;
+}
+
+.logo-icon{
+    cursor:pointer;
+}
+
 /* ===========================
 PROGRESS
 =========================== */
@@ -89,6 +106,7 @@ h1{
     text-align:center;
     font-size:36px;
     margin-top:10px;
+    margin-bottom:0;
 }
 
 h2{
@@ -100,7 +118,8 @@ h2{
 p{
     text-align:center;
     color:#64748b;
-    margin-top:15px;
+    margin-top:20px;
+    margin-bottom:0;
     line-height:1.7;
 }
 
@@ -145,6 +164,7 @@ button{
     border:none;
     transition:.3s;
     font-family:inherit;
+    font-size:16px;
 }
 
 .next{
@@ -154,7 +174,7 @@ button{
     border-radius:14px;
     background:#1864AB;
     color:white;
-    font-size:17px;
+    font-size:16px;
     font-weight:600;
 }
 
@@ -551,6 +571,7 @@ POSTCODE CHECKER
 .postcode-input-row{
     display:flex;
     gap:12px;
+    margin-top:20px;
     margin-bottom:10px;
 }
 
@@ -566,7 +587,7 @@ POSTCODE CHECKER
     background:#1864AB;
     color:white;
     font-weight:600;
-    font-size:14.5px;
+    font-size:16px;
 }
 
 .postcode-input-row button:hover{
@@ -670,8 +691,13 @@ RESPONSIVE
 
 @media(max-width:768px){
 
+body{
+    padding-left:1.5rem;
+    padding-right:1.5rem;
+}
+
 .step{
-    padding:30px;
+    padding:1.5rem;
 }
 
 .cards,
